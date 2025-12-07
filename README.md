@@ -1,1 +1,1 @@
-# LifeSmartAssistant
+# LifeSmart-Assistant
